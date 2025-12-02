@@ -67,7 +67,7 @@ def lambda_handler(event, context):
         month = int(event.get("month", 1))
         months = [{"year": year, "month": month}]
 
-    # ✅ Make sure results is always defined before the loop
+   
     results = []
 
     for m in months:
