@@ -1,11 +1,11 @@
 import json
 import boto3
-from urllib.request import urlopen  # built-in in Lambda
+from urllib.request import urlopen  
 
 s3 = boto3.client("s3")
 
-BUCKET = "sogibucket-demo"      # 👈 change this
-PREFIX = "raw/nyc"          # 👈 change if you like
+BUCKET = "sogibucket-demo"      
+PREFIX = "raw/nyc"         
 BASE_URL = "https://d37ci6vzurychx.cloudfront.net/trip-data"
 
 
